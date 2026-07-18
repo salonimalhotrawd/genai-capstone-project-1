@@ -1,0 +1,21 @@
+{
+    "provider": "anthropic",
+    "openai": {
+        "model": "gpt-4o-mini",
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "max_tokens": 200
+    },
+    "gemini": {
+        "model": "gemini-3-flash-preview",
+        "temperature": 0.6,
+        "top_p": 0.8,
+        "max_tokens": 300
+    },
+    "anthropic": {
+        "model": "claude-sonnet-4-6",
+        "temperature": 0.9,
+        "top_p": 0.6,
+        "max_tokens": 900
+    }
+}

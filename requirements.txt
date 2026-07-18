@@ -1,0 +1,8 @@
+openai>=2.0.0
+google-genai
+anthropic
+ollama
+huggingface_hub
+transformers
+python-dotenv
+streamlit
