@@ -12,7 +12,7 @@ st.set_page_config(
 
 st.title("🤖 Multi LLM Chatbot")
 
-# Initialize conversation
+# Initialize conversation if history is empty
 if "history" not in st.session_state:
     st.session_state["history"] = [
         {
